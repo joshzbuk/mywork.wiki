@@ -1,0 +1,1 @@
+Today we learned about inline, internal and external CSS.
